@@ -69,9 +69,9 @@ The tuned forest scored 0.772 ROC-AUC in cross-validation, so the gap against th
 
 ```
 loan_approval_model.ipynb      Full analysis with executed outputs and charts
-loan_approval_model.joblib     Saved pipeline (preprocessing + tuned model)
-data/loan_train.csv            Dataset snapshot used for the run
 ```
+
+The dataset is not committed here: the notebook downloads it from the source link above on first run. Running the last cells saves `loan_approval_model.joblib` locally.
 
 ## How to run
 
